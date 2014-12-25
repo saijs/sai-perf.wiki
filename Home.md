@@ -5,6 +5,8 @@
 * http://www.w3.org/TR/navigation-timing-2/
 * http://www.w3.org/TR/resource-timing/
 * http://googledevelopers.blogspot.com/2013/12/measuring-network-performance-with.html
+* [Timing and Performance APIs - msdn](http://msdn.microsoft.com/en-us/library/ie/hh772738(v=vs.85\).aspx)
+* http://www.cnblogs.com/_franky/archive/2011/11/07/2238980.html
 
 ## HAR Specification
 
