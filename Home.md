@@ -23,3 +23,4 @@
   * https://github.com/janodvarko/harviewer
   * http://www.softwareishard.com/blog/har-viewer/
 * https://code.google.com/p/harviewer/
+* https://github.com/s3u/har-view
