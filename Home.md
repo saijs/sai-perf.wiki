@@ -1,12 +1,16 @@
 
-## 参考
+## Navigation Performance Timing API
 
 * http://www.w3.org/TR/navigation-timing/
 * http://www.w3.org/TR/navigation-timing-2/
-* http://www.w3.org/TR/resource-timing/
 * http://googledevelopers.blogspot.com/2013/12/measuring-network-performance-with.html
 * [Timing and Performance APIs - msdn](http://msdn.microsoft.com/en-us/library/ie/hh772738(v=vs.85\).aspx)
 * http://www.cnblogs.com/_franky/archive/2011/11/07/2238980.html
+
+## Resource Timing API
+
+* http://www.w3.org/TR/resource-timing/
+* [Resource Timing practical tips](http://www.stevesouders.com/blog/2014/08/21/resource-timing-practical-tips/)
 * [Resource Timing Support List](http://caniuse.com/#feat=resource-timing)
 
   ![resourceTiming.png](https://t.alipayobjects.com/images/T1C30eXdXkXXXXXXXX.png)
