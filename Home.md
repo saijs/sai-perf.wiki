@@ -32,3 +32,8 @@
   * http://www.softwareishard.com/blog/har-viewer/
 * https://code.google.com/p/harviewer/
 * https://github.com/s3u/har-view
+
+## 相关参考
+
+* [利用HTML5监控网站性能](http://www.programmer.com.cn/14601/) - 携程
+* [7 天打造前端性能监控系统](http://fex.baidu.com/blog/2014/05/build-performance-monitor-in-7-days/) - Baidu
