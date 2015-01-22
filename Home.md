@@ -37,3 +37,10 @@
 
 * [利用HTML5监控网站性能](http://www.programmer.com.cn/14601/) - 携程
 * [7 天打造前端性能监控系统](http://fex.baidu.com/blog/2014/05/build-performance-monitor-in-7-days/) - Baidu
+* [Measuring the speed of resource loading with JavaScript and HTML5](http://blog.trasatti.it/2012/12/measuring-the-speed-of-resource-loading-with-javascript-and-html5.html)
+* [Measuring Page Load Speed with Navigation Timing](http://www.html5rocks.com/en/tutorials/webperformance/basics/)
+* [Stop worrying about Time To First Byte (TTFB)](https://blog.cloudflare.com/ttfb-time-to-first-byte-considered-meaningles/)
+* [An Introduction to the Resource Timing API](http://calendar.perfplanet.com/2012/an-introduction-to-the-resource-timing-api/)
+* [Mozilla dromaeo](http://dromaeo.com/)
+* [Apple sunspider](http://www.webkit.org/perf/sunspider/sunspider.html)
+* http://stackoverflow.com/questions/111368/how-do-you-performance-test-javascript-code
